@@ -31,7 +31,9 @@
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪</summary>
-  <p> Tempest's Portugal! @THE-TEMPIST
+  <p> Tempest's Portugal! <img width="430" height="31" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
+
+
  </p>
 </details>
 
