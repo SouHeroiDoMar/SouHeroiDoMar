@@ -31,7 +31,8 @@
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪</summary>
-  <p> nominating for Portugal! </p>
+  <p> Tempest's Portugal! @THE-TEMPIST />
+ </p>
 </details>
 
 <details>
