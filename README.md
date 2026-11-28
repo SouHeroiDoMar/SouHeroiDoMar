@@ -31,7 +31,7 @@
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪</summary>
-  <p> Tempest's Portugal! @THE-TEMPIST />
+  <p> Tempest's Portugal! @THE-TEMPIST
  </p>
 </details>
 
