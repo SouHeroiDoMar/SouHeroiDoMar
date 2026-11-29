@@ -31,7 +31,7 @@
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪</summary>
-  <p> Tempest's Portugal! <img align= right width="200" height="20" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
+  <p> Tempest's Portugal! <img align= right width="200" height="25" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
 
 
  </p>
