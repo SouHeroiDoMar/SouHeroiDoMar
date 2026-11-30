@@ -45,7 +45,7 @@ Ponytown's Portugal! @every-pony <img width="250" height="25" alt="{EADEF51B-1DF
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆BOUNDARIES ╰⊹ ࣪</summary>
-  <p> i do not tolerate disrespect to me, my friends or my country | do not int if DNI, DNIUF, DNIUCF or DNIUID | IWC, i get stressed easily | do not vent to guilt trip me, or just vent in general uf or cf (unprepared) | RP is fine (depends) unless its problematic. </p>
+  <p> i do not tolerate disrespect to me, my friends or my country | do not int if DNI, DNIUF, DNIUCF or DNIUID | IWC, i get stressed easily | do not vent to guilt trip me, or just vent in general uf or cf (unprepared) | RP is fine (depends) unless its problematic | DNI ukfr, incest and other problematic ships </p>
 </details>
 
 
