@@ -32,7 +32,7 @@
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪</summary>
   <p> Tempest's Portugal! <img align= right width="270" height="25" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
-Ponytown's Portugal! @every-pony <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-BD20FE6B658E}" src="https://github.com/user-attachments/assets/a7d3edbc-571d-4e5b-8d34-da783244bf11" />
+Ponytown's Portugal! <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-BD20FE6B658E}" src="https://github.com/user-attachments/assets/a7d3edbc-571d-4e5b-8d34-da783244bf11" />
  </p>
 </details>
 
