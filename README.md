@@ -28,13 +28,12 @@
     <em> basic dni criteria | block freely if you disrespect my boundaries </em><br>
 </div>
 
-
-<details>
-  <summary>.𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪</summary>
-  <p> Tempest's Portugal! <img align= right width="300" height="27" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
+<div style="background-color: #1a1a2e;">
+  <h4 style="color: #ff0000"; font-style: italic;">
+    <em>→ 𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪ </em><br>
+</div> ݁
+ Tempest's Portugal! <img align= right width="300" height="27" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
 Ponytown's Portugal! <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-BD20FE6B658E}" src="https://github.com/user-attachments/assets/a7d3edbc-571d-4e5b-8d34-da783244bf11" />
- </p>
-</details>
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆HOW 2 COMMUNICATE W ME ╰⊹ ࣪</summary>
