@@ -1,6 +1,7 @@
 <img align = center width="1014" height="128" alt="image" src="https://github.com/user-attachments/assets/e0786c11-9e26-451e-8c01-e6f63d8fed77" />
 
-<img align= left width="512" height="512" alt="22_Sem_Titulo_20261107180424" src="https://github.com/user-attachments/assets/49476622-2683-4ab5-a5ed-7e04d8600a0f" />
+<img align = left width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/04e3bb2d-c5a4-4967-ab79-a6490a7d0a0d" />
+
 
 <div style="background-color: #1a1a2e;">
   <h3 style="color: #ff0000"; font-style: italic;">
@@ -32,7 +33,7 @@
   <h4 style="color: #ff0000"; font-style: italic;">
     <em>→ 𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪ </em><br>
 </div> ݁
- Tempest's Portugal! <img align= right width="270" height="25" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
+ Tempest's Portugal! <img align= right width="300" height="21" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
 Ponytown's Portugal! <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-BD20FE6B658E}" src="https://github.com/user-attachments/assets/a7d3edbc-571d-4e5b-8d34-da783244bf11" />
 
 <details>
