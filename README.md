@@ -53,5 +53,4 @@ Ponytown's Portugal! <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-
   <p> i do not tolerate disrespect to me, my friends or my country | do not int if DNI, DNIUF, DNIUCF or DNIUID | IWC, i get stressed easily | do not vent to guilt trip me, or just vent in general uf or cf (unprepared) | RP is fine (depends) unless its problematic | DNI ukfr (or dont mention), incest and other problematic ships </p>
 </details>
 
-
 <img align = center width="1014" height="128" alt="image" src="https://github.com/user-attachments/assets/e0786c11-9e26-451e-8c01-e6f63d8fed77" />
