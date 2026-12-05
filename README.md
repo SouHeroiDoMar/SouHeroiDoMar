@@ -1,11 +1,16 @@
-<img align = center width="1014" height="128" alt="image" src="https://github.com/user-attachments/assets/e0786c11-9e26-451e-8c01-e6f63d8fed77" />
+<img align = center width="1014" height="256" alt="image" src="https://github.com/user-attachments/assets/5a9f0e95-4707-4dca-bde7-83855fd8f14b" />
 
-<img align = left width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/04e3bb2d-c5a4-4967-ab79-a6490a7d0a0d" />
 
+<img align = left width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/8648dd8a-4488-4a04-b7a5-29b99cb13dec" />
+
+<div style="background-color: #1a1a2e;">
+  <h7 style="color: #ff0000"; font-style: italic;">
+    <em> | omg they are under the mistletoe 😳 kiss kiss | MERRY CHRISTMAS!!! </em><br>
+</div>
 
 <div style="background-color: #1a1a2e;">
   <h3 style="color: #ff0000"; font-style: italic;">
-    <em> 𖥻 ׁ ׅ MY PAGE ﹒ ◡◡ </em><br>
+    <em> 𖥻 ׁ ׅ MY JOLLY PAGE ﹒ ◡◡ </em><br>
 </div>
 
 <div style="background-color: #1a1a2e;">
@@ -20,13 +25,13 @@
 
 <div style="background-color: #1a1a2e;">
   <h4 style="color: #ff0000"; font-style: italic;">
-    <em>→ my best friends!!!! </em><br>
+    <em>→ my best jolliest friends!!!! </em><br>
 </div>
 @poltergeistxo and @zephhatred
 
 <div style="background-color: #1a1a2e;">
   <h5 style="color: #ff0000"; font-style: italic;">
-    <em> basic dni criteria | block freely if you disrespect my boundaries </em><br>
+    <em> basic dni criteria | block freely if you disrespect my merry boundaries </em><br>
 </div>
 
 <div style="background-color: #1a1a2e;">
