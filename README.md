@@ -38,8 +38,12 @@
   <h4 style="color: #ff0000"; font-style: italic;">
     <em>→ 𖥔 ݁ ˖╭ ┆TITLES ╰⊹ ࣪ </em><br>
 </div> ݁
- Tempest's Portugal! <img align= right width="270" height="21" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
-Ponytown's Portugal! <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-BD20FE6B658E}" src="https://github.com/user-attachments/assets/a7d3edbc-571d-4e5b-8d34-da783244bf11" />
+ Tempest's Portugal! 
+
+Ponytown's Portugal! @every-pony and @pt-fandom
+    <img align= right width="270" height="21" alt="image" src="https://github.com/user-attachments/assets/349b54c2-61bd-4716-9abf-0e89fa96810f" />
+    <img width="300" height="27" alt="{EADEF51B-1DF8-4517-A227-BD20FE6B658E}" src="https://github.com/user-attachments/assets/a7d3edbc-571d-4e5b-8d34-da783244bf11" /> 
+<img width="300" height="34" alt="{3C6D4497-D609-4493-8903-4B40ADD0CFFD}" src="https://github.com/user-attachments/assets/fa3e09c3-405f-434c-9c4c-1cd7bd10f45a" />
 
 <details>
   <summary>.𖥔 ݁ ˖╭ ┆HOW 2 COMMUNICATE W ME ╰⊹ ࣪</summary>
