@@ -1,3 +1,4 @@
 <picture>
-<img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/1bbafb52-c879-41b2-8976-c8e65ab2cdad" />
-<picture></picture>
+<img width="640" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
+</picture>
+wip
