@@ -2,7 +2,7 @@
 <img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=3200&pause=1000&color=801e0f&width=650&lines=As+armas+e+os+bar%C3%B5es+assinalados%2C;Que+da+ocidental+praia+Lusitana%2C;Por+mares+nunca+de+antes+navegados%2C;Passaram+ainda+al%C3%A9m+da+Taprobana%2C;Em+perigos+e+guerras+esfor%C3%A7ados%2C;Mais+do+que+prometia+a+for%C3%A7a+humana%2C;E+entre+gente+remota+edificaram;Novo+Reino%2C+que+tanto+sublimaram%3B" alt="Os Lusíadas" /> $\scriptsize \color{#833922}{\text{Os Lusíadas/The Lusíadas}}$
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=3200&pause=1000&color=350003&width=650&lines=As+armas+e+os+bar%C3%B5es+assinalados%2C;Que+da+ocidental+praia+Lusitana%2C;Por+mares+nunca+de+antes+navegados%2C;Passaram+ainda+al%C3%A9m+da+Taprobana%2C;Em+perigos+e+guerras+esfor%C3%A7ados%2C;Mais+do+que+prometia+a+for%C3%A7a+humana%2C;E+entre+gente+remota+edificaram;Novo+Reino%2C+que+tanto+sublimaram%3B" alt="Os Lusíadas" /> $\scriptsize \color{#833922}{\text{Os Lusíadas/The Lusíadas by Luís de Camões}}$
 
 <div align="left">
   <picture>
@@ -66,3 +66,6 @@
 <img width="348" height="104" alt="{7046EC28-C80B-4279-A11B-E34A6C136D98}" src="https://github.com/user-attachments/assets/245598f7-4ae2-4b95-a4d8-176eecdcfcd7" />
   <p>
 </details>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=882007&width=720&lines=%C3%80+barca%2C+%C3%A0+barca%2C+houl%C3%A1%21+que+temos+gentil+mar%C3%A9%21;%E2%80%94+Ora+venha+o+carro+a+r%C3%A9%21;;Bem+est%C3%A1%21;Vai+tu+muitieram%C3%A1%2C;e+atesa+aquele+palanco;e+despeja+aquele+banco%2C;pera+a+gente+que+vir%C3%A1.;%C3%80+barca%2C+%C3%A0+barca%2C+hu-u%21;Asinha%2C+que+se+quer+ir%21;Oh%2C+que+tempo+de+partir%2C;louvores+a+Berzebu%21;%E2%80%94+Ora%2C+sus%21+que+fazes+tu%3F;Despeja+todo+esse+leito%21;;Abaixa+aram%C3%A1+esse+cu%21;Faze+aquela+poja+lesta;e+alija+aquela+dri%C3%A7a.;;Oh%2C+que+caravela+esta%21;P%C3%B5e+bandeiras%2C+que+%C3%A9+festa.;Verga+alta%21+%C3%82ncora+a+pique%21" alt="Diabo lines" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=844723&width=720&lines=Feito%2C+feito%21;;;;;;;;;;;;;;Em+boa+hora%21+Feito%2C+feito%21;;;;Oh-oh%2C+ca%C3%A7a%21+Oh-oh%2C+i%C3%A7a%2C+i%C3%A7a%21" alt="Companheiro lines" /> $\scriptsize \color{#833922}{\text{Diabo e Companheiro - Auto Da Barca do Inferno / Satan and the Helper - The Act of the Ship of Hell by Gil Vicente}
