@@ -27,7 +27,7 @@
 
 <details>
   <summary> $\large \color{#204593}{\text{about me ๋࣭ ⭑}}$ </summary>
-  <p> $\small \color{#e8e8e8}{\text{➺ ch/cb, geography, history, flavor frenzy gnb fan✦}}$
+  <p> $\small \color{#6793af}{\text{➺ ch/cb, geography, history, flavor frenzy gnb fan✦}}$
   
   $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$, $\small \color{#111000}{\text{prussia✦}}$, $\small \color{#c2b5a1}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
  
@@ -57,7 +57,7 @@
 
 <details>
   <summary> $\large \color{#e2e2e2}{\text{nominations 🎖}}$ </summary>
- idk what happened to my tempest nomination. accounts in order @pt-everypony and @pt-fandom ♥︎ TYSM!
+ $\color{#e8e8e8}{\text{idk what happened to my tempest nomination. accounts in order @pt-everypony and @pt-fandom ♥︎ TYSM!}}$
  <picture>
 <img align= left width="654" height="61" alt="{9C4EE98B-2011-407F-AB3D-DFDC0C8FDCB6}" src="https://github.com/user-attachments/assets/f974a65a-8692-461c-bac0-376c9d1b39b7" />
 <picture>
