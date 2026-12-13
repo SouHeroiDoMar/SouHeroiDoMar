@@ -46,6 +46,8 @@
   $\small \color{#a7b09d}{\text{➺ strawpage:}}$ https://thekingdomofportugal.straw.page
   
   $\small \color{#a7b09d}{\text{➺ prns.cc:}}$ https://en.pronouns.page/@spriggs-underdog
+
+  $\small \color{#a7b09d}{\text{➺ color my tree:}}$ https://colormytree.me/2026/01M9QQYEX4ZG78HVS4PFS9V5PF
 </p>
 </details>
 
