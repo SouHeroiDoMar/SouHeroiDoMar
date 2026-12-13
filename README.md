@@ -2,7 +2,7 @@
 <img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
 </picture>
 
-<h3> $\color{#871f06}{\text{"A Pátria honrai, que a Pátria vos contempla"}}$
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3500&pause=1200&color=871F06&width=650&lines=%22A+P%C3%A1tria+honrai%2C+que+a+P%C3%A1tria+vos+contempla%22" alt="Animated quote" />
 
 <div align="left">
   <picture>
@@ -26,12 +26,12 @@
 </div>
 
 <details>
-  <summary> <h6> $\color{#204593}{\text{about me}}$ </summary>
-  <p> <h6> $\color{#e8e8e8}{\text{my name is spriggs}}$
+  <summary> $\large \color{#204593}{\text{about me}}$ </summary>
+  <p> <h6> $\small \color{#e8e8e8}{\text{ch/cb, geography, history, flavor frenzy gnb fan}}$
   
- <h7> $\color{#4e0500}{\text{portugal (HEAVYKIN)}}$, $\color{#111000}{\text{prussia}}$, $\color{#c2b5a1}{\text{ahe}}$ $\color{#4372a9}{\text{fictkin}}$ 
+  $\small \color{#4e0500}{\text{portugal (HEAVYKIN)}}$, $\small \color{#111000}{\text{prussia}}$, $\small \color{#c2b5a1}{\text{ahe}}$ $\color{#4372a9}{\text{fictkin}}$ 
  
- <h7> $\color{#796333}{\text{portuguese ; minor}}$ 
+  $\small \color{#796333}{\text{portuguese ; minor}}$ 
  
  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/bac76d5f-0a94-4dda-825d-b74aa0cc8c5f" />
   <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/75bb62f0-19fa-4f2a-847f-abe3d93cb561"
@@ -40,9 +40,27 @@
 </details>
 
 <details>
-  <summary> <h6> $\color{#204593}{\text{links and ways to interact with me}}$ </summary>
-  <p> <h6> $\color{#e8e8e8}{\text{discord: therealsatomi}}$
-  <h6> $\color{#e8e8e8}{\text{strawpage: https://thekingdomofportugal.straw.page }}$
- 
+  <summary> $\large \color{#46583b}{\text{links and ways to interact with me}}$ </summary>
+  <p> $\small \color{#a7b09d}{\text{discord: therealsatomi}}$
+  
+  $\small \color{#a7b09d}{\text{strawpage:}}$ https://thekingdomofportugal.straw.page
+  
+  $\small \color{#a7b09d}{\text{prns.cc:}}$ https://en.pronouns.page/@spriggs-underdog
 </p>
+</details>
+
+<details>
+  <summary> $\large \color{#7f672a}{\text{DNI}}$ </summary>
+  <p> $\scriptsize \color{#907e2c}{\text{pedos, groomers, inc.st shippers, dark shippers, FrUK and SpaPort (just dont mention), problematic people, trolls, homo/xeno/transphobes, racists, mysogynists, misandrists, just a basic dni criteria}}$
+</p>
+</details>
+
+<details>
+  <summary> $\large \color{#e2e2e2}{\text{nominations}}$ </summary>
+ idk what happened to my tempest nomination. accounts in order @pt-everypony and @pt-fandom
+ <picture>
+<img align= left width="654" height="61" alt="{9C4EE98B-2011-407F-AB3D-DFDC0C8FDCB6}" src="https://github.com/user-attachments/assets/f974a65a-8692-461c-bac0-376c9d1b39b7" />
+<picture>
+<img width="348" height="104" alt="{7046EC28-C80B-4279-A11B-E34A6C136D98}" src="https://github.com/user-attachments/assets/245598f7-4ae2-4b95-a4d8-176eecdcfcd7" />
+  <p>
 </details>
