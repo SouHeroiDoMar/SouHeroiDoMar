@@ -4,7 +4,7 @@
 
 [![Readme Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&width=435&lines=Her%C3%B3is+do+mar%2C+nobre+povo%2C;Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!)](https://git.io/typing-svg)
 
-$\scriptsize \color{#833922}{\text{A Portuguesa}}$
+$\tiny \color{#833922}{\text{A Portuguesa}}$
 
 <div align="left">
   <picture>
