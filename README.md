@@ -4,3 +4,37 @@
 
 <h3> $\color{#871f06}{\text{"A Pátria honrai, que a Pátria vos contempla"}}$
 
+<div align="left">
+  <picture>
+    <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/aaf8f58a-50b9-4059-a29a-4ee6ab05bd5b" />
+    <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/770225e8-9fc6-4400-b4f9-1fab2af10288" />
+    <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/090e1718-ba53-43b0-a562-48be051a265c" />
+    <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/6e3b7f9f-bd6a-4561-97c5-f30de7653f17" />
+    <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/65196236-e4bb-4483-a8ae-cd035aa76645" />
+    <img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/91665254-cc83-4675-b239-8403a84a5c22" />
+    <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/f0b9869a-5fc8-4448-b71d-fd4aa20e181d" />
+    <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/620c4978-4eeb-46ea-a985-27e17e21a0e2" />
+    <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/1e46a8ba-3f47-4bcb-9464-992d40b4f617" />
+    <img width="70" height="50" alt="{44DC8D1B-1C8C-4775-A406-2374DAE7B399}" src="https://github.com/user-attachments/assets/fa73232d-7eb1-4ab8-9ba0-12ceb8eebe94"/>
+    <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/5893a229-8f24-4d9d-9473-3bdc35f737b6" />
+    <img width="70" height="50" alt="{218D8C62-DB42-4148-884A-D1EC043A6568}" src="https://github.com/user-attachments/assets/3d9e3c49-f752-4ef5-b7f2-af25cf24b67f" />
+    <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/4aa5c423-160a-4e0f-b29c-07acf99f1bd9" />
+    <img width="70" height="50" alt="{36DB8986-8931-44DF-B6DF-DBC326741DFE}" src="https://github.com/user-attachments/assets/4346926b-cf05-455d-b3cf-0b20956ce6a9" />
+    <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/8cec1057-251e-4c78-adad-f8a4cbf25e9a" />
+    <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/9ac21d98-c77c-4cc6-a5d3-ea7b065a25ab" />
+  </picture>
+</div>
+
+<details>
+  <summary> <h6> $\color{#204593}{\text{about me}}$ </summary>
+  <p> <h6> $\color{#e8e8e8}{\text{my name is spriggs}}$
+  
+ <h7> $\color{#4e0500}{\text{portugal (HEAVYKIN)}}$, $\color{#111000}{\text{prussia}}$, $\color{#c2b5a1}{\text{ahe}}$ $\color{#4372a9}{\text{fictkin}}$ 
+ 
+ <h7> $\color{#796333}{\text{portuguese ; minor}}$ 
+ 
+ <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/bac76d5f-0a94-4dda-825d-b74aa0cc8c5f" />
+  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/75bb62f0-19fa-4f2a-847f-abe3d93cb561"
+/>
+</p>
+</details>
