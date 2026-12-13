@@ -2,7 +2,9 @@
 <img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=3200&pause=1000&color=350003&width=650&lines=As+armas+e+os+bar%C3%B5es+assinalados%2C;Que+da+ocidental+praia+Lusitana%2C;Por+mares+nunca+de+antes+navegados%2C;Passaram+ainda+al%C3%A9m+da+Taprobana%2C;Em+perigos+e+guerras+esfor%C3%A7ados%2C;Mais+do+que+prometia+a+for%C3%A7a+humana%2C;E+entre+gente+remota+edificaram;Novo+Reino%2C+que+tanto+sublimaram%3B" alt="Os Lusíadas" /> $\scriptsize \color{#833922}{\text{Os Lusíadas/The Lusíadas by Luís de Camões}}$
+[![Readme Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=350003&width=435&lines=Her%C3%B3is+do+mar%2C+nobre+povo%2C;Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!)](https://git.io/typing-svg)
+
+</p> $\scriptsize \color{#833922}{\text{Os Lusíadas/The Lusíadas by Luís de Camões}}$
 
 <div align="left">
   <picture>
