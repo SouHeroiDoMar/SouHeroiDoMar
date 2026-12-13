@@ -2,7 +2,7 @@
 <img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3500&pause=1200&color=871F06&width=650&lines=%22A+P%C3%A1tria+honrai%2C+que+a+P%C3%A1tria+vos+contempla%22" alt="Animated quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=3200&pause=1000&color=801e0f&width=650&lines=As+armas+e+os+bar%C3%B5es+assinalados%2C;Que+da+ocidental+praia+Lusitana%2C;Por+mares+nunca+de+antes+navegados%2C;Passaram+ainda+al%C3%A9m+da+Taprobana%2C;Em+perigos+e+guerras+esfor%C3%A7ados%2C;Mais+do+que+prometia+a+for%C3%A7a+humana%2C;E+entre+gente+remota+edificaram;Novo+Reino%2C+que+tanto+sublimaram%3B" alt="Os Lusíadas" /> $\scriptsize \color{#833922}\text{Os Lusíadas/The Lusíadas}}$
 
 <div align="left">
   <picture>
