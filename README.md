@@ -42,7 +42,7 @@
 <details>
   <summary> <h6> $\color{#204593}{\text{links and ways to interact with me}}$ </summary>
   <p> <h6> $\color{#e8e8e8}{\text{discord: therealsatomi}}$
-  <h6> $\color{#e8e8e8}{\text{strawpage: https://thekingdomofportugal.straw.page}}$
+  <h6> $\color{#e8e8e8}{\text{strawpage: https://thekingdomofportugal.straw.page }}$
  
 </p>
 </details>
