@@ -51,7 +51,7 @@
 
 <details>
   <summary> $\large \color{#7f672a}{\text{DNI}}$ </summary>
-  <p> $\scriptsize \color{#907e2c}{\text{pedos, groomers, inc.st shippers, dark shippers, FrUK and SpaPort (just dont mention), problematic people, trolls, homo/xeno/transphobes, racists, mysogynists, misandrists, just a basic dni criteria}}$
+  <p> $\scriptsize \color{#afa783}{\text{pedos, groomers, inc.st, dark shippers, FrUK and SpaPort (just dont mention), problematic people, trolls, homo/xeno/transphobes, racists, mysogynists, misandrists, just a basic dni criteria}}$
 </p>
 </details>
 
