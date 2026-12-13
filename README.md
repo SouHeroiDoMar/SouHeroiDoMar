@@ -69,7 +69,7 @@ $\tiny \color{#833922}{\text{A Portuguesa}}$
   <p>
 </details>
 
-$\LARGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente (might be buggy, still working on it. ignore scene 2)}}$
+$\LARGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente}}$
 
 $\tiny \color{#dcd2d6}{\text{A morality play composed by Gil Vicente for the most serene and devoutly Catholic Queen Leonor—our sovereign—and performed by her command before the powerful prince and most exalted King Manuel}}$
 $\tiny \color{#dcd2d6}{\text{the first of that name to rule Portugal.}}$
