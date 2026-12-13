@@ -71,13 +71,19 @@ $\tiny \color{#833922}{\text{A Portuguesa}}$
 
 $\LARGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente (might be buggy, still working on it. ignore scene 2)}}$
 
-<h7> The first interlocutor is a nobleman, accompanied by a page who carries the train of his cloak and a high-backed chair. The captain of the infernal vessel begins speaking before the nobleman arrives:
+$\tiny \color{#dcd2d6}{\text{A morality play composed by Gil Vicente for the most serene and devoutly Catholic Queen Leonor—our sovereign—and performed by her command before the powerful prince and most exalted King Manuel, the first of that name to rule Portugal.}}$
+
+$\tiny \color{#dcd2d6}{\text{Here begins the exposition and argument of the work. In this play, it is depicted that, at the very moment we breathe our last, we suddenly arrive at a river—a river we are compelled to cross—where two boats await at the landing: one bound for Paradise, and the other for Hell. Each vessel has its own captain at the prow: the boat for Paradise is steered by}}$ $\tiny \color{#89CFF0}{ an Angel}}$, $\tiny \color {#dcd2d6}{\text{while the boat for Hell is manned by}}$ $\tiny \color{#871F06}{\text{an infernal captain}}$ $\tiny \color {#dcd2d6}{\text{and}}$ $\tiny \color{#871F06}{\text{his}}$ $\tiny \color{#C9523B}{\text{companion.}}$
+
+$\tiny \color{#dcd2d6}{\text{Passengers:}}$ $\tiny \color{#D4AF37}{\text{A Nobleman}}$, a Usurer, a Simpleton (Joane), a Shoemaker, a Friar, a Procuress, a Jew, a Magistrate and a Prosecutor, a Hanged Man, and four Knights.
+
+$\tiny \color{#a58a85}{\text{The first interlocutor is a}}$ $\tiny \color{#D4AF37}{\text{nobleman}}$, $\tiny \color{#a58a85}{\text{accompanied by a page who carries}}$ $\tiny \color{#D4AF37}{\text{the train of his cloak and a high-backed chair}}$. $\tiny \color{#871F06}{\text{The captain of the infernal vessel}}$ $\tiny \color{#a58a85}{\text{begins speaking before}}$ $\tiny \color{#D4AF37}{\text{the nobleman}}$ $\tiny \color{#a58a85}{\text{arrives}}$:
 
 <!-- Scene 1: Opening (Synced Diabo & Companheiro) -->
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=871F06&width=720&lines=To+the+boat%2C+to+the+boat%2C+houl%C3%A1%21;for+we+have+a+fair+tide%21+-+Now+bring+the+cart+astern%21;+;Go+you+muitieram%C3%A1%2C;and+taut+that+tackle;and+clear+that+bench%2C;for+the+folk+who+will+come.;To+the+boat%2C+to+the+boat%2C+hu-u%21;Quickly%2C+for+it+wants+to+go%21;Oh%2C+what+a+time+to+depart%2C;praises+to+Beelzebub%21+-+Now%2C+up%21+what+are+you+doing%3F;Clear+out+all+that+bed%21;+;Lower+aram%C3%A1+that+ass%21;Make+that+sheet+line+quick;and+let+go+that+halyard.;+;Oh%2C+what+a+caravel+this+is%21;Put+up+flags%2C+for+it+is+a+feast.;Yardarm+high%21+Anchor+a-peak%21" alt="Diabo - Scene 1" />
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=C9523B&width=720&lines=+;+;Done%2C+done%21+Well+said%21;+;+;+;+;+;+;+;+;+;In+a+good+hour%21+Done%2C+done%21;+;+;+;Oh-oh%2C+haul%21+Oh-oh%2C+hoist%2C+hoist%21;+;+;+" alt="Companheiro - Scene 1" />
 
-$\scriptsize \color{#833922}{\text{SCENE 1}}$ $\scriptsize \color{#871F06}{\text{Diabo (Satan/Demon)}}$ $\scriptsize \color{#833922}{\text{and}}$ $\scriptsize \color{#C9523B}{\text{Companheiro (Satan's/Demon's helper)}}$
+$\scriptsize \color{#833922}{\text{SCENE 1}}$ $\scriptsize \color{#871F06}{\text{Diabo (Satan/Demon)}}$ $\scriptsize \color{#833922}{\text{and}}$ $\scriptsize \color{#C9523B}{\text{Companheiro (Satan's/Demon's companion)}}$
 
 $\small \color{#734a41}{\text{The nobleman arrives, approaching the infernal boat.}}$
 
