@@ -31,7 +31,7 @@
   
   $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$, $\small \color{#111000}{\text{prussia✦}}$, $\small \color{#c2b5a1}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
  
-  $\small \color{#796333}{\text{➺ portuguese ; minor✦}}$ 
+  $\small \color{#6793af}{\text{➺ portuguese ; minor✦}}$ 
  
  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/bac76d5f-0a94-4dda-825d-b74aa0cc8c5f" />
   <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/75bb62f0-19fa-4f2a-847f-abe3d93cb561"
