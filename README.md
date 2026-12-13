@@ -67,7 +67,7 @@
   <p>
 </details>
 
-$\LARGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente (might be buggy, still working on it. ignore scene 2 for now)}}$
+$\LARGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente (might be buggy, still working on it. ignore scene 2)}}$
 
 <!-- Scene 1: Opening (Synced Diabo & Companheiro) -->
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=871F06&width=720&lines=To+the+boat%2C+to+the+boat%2C+houl%C3%A1%21;for+we+have+a+fair+tide%21+-+Now+bring+the+cart+astern%21;+;Go+you+muitieram%C3%A1%2C;and+taut+that+tackle;and+clear+that+bench%2C;for+the+folk+who+will+come.;To+the+boat%2C+to+the+boat%2C+hu-u%21;Quickly%2C+for+it+wants+to+go%21;Oh%2C+what+a+time+to+depart%2C;praises+to+Beelzebub%21+-+Now%2C+up%21+what+are+you+doing%3F;Clear+out+all+that+bed%21;+;Lower+aram%C3%A1+that+ass%21;Make+that+sheet+line+quick;and+let+go+that+halyard.;+;Oh%2C+what+a+caravel+this+is%21;Put+up+flags%2C+for+it+is+a+feast.;Yardarm+high%21+Anchor+a-peak%21" alt="Diabo - Scene 1" />
