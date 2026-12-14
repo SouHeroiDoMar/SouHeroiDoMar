@@ -97,7 +97,7 @@ $\small \color{#a58a85}{\text{The}}$ $\small \color{#D4AF37}{\text{nobleman arri
 $\scriptsize \color{#833922}{\text{SCENE 2}}$ $\scriptsize \color{#871F06}{\text{Diabo}}$ $\scriptsize \color{#833922}{\text{,}}$ $\scriptsize \color{#D4AF37}{\text{Fidalgo (Nobleman)}}$ $\scriptsize \color{#833922}{\text{and}}$ $\scriptsize \color{#89CFF0}{\text{Anjo (Angel)}}$
 
 <details>
-  <summary> $\large \color{#D4AF37}{\text{Fidalgo's/Nobleman's destiny and sins}$ </summary>
+  <summary> $\small \color{#D4AF37}{\text{Fidalgo's/Nobleman's destiny and sins}}$ </summary>
   <p> $\tiny \color{#deba45}{\text{➺ destiny: hell}}$
 
   $\tiny \color{#deba45}{\text{➺ sins:}}$
