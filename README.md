@@ -31,7 +31,7 @@ $\tiny \color{#833922}{\text{A Portuguesa}}$
   <summary> $\large \color{#204593}{\text{about me ๋࣭ ⭑}}$ </summary>
   <p> $\small \color{#6793af}{\text{➺ ch/cb, geography, history, flavor frenzy and gnb fan. ✦ . OBSESSED with age of discovery and the act of the ship of hell}}$
   
-  $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$, $\small \color{#111000}{\text{prussia✦}}$, $\small \color{#c2b5a1}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
+  $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$ $\small \color{#6793af}{\text{,}}$ $\small \color{#111000}{\text{prussia✦}}$ $\small \color{#6793af}{\text{,}}$ $\small \color{#c2b5a1}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
  
   $\small \color{#6793af}{\text{➺ portuguese ; minor✦}}$ 
  
@@ -101,7 +101,8 @@ $\scriptsize \color{#833922}{\text{SCENE 2}}$ $\scriptsize \color{#871F06}{\text
   <p> $\tiny \color{#e3c256}{\text{➺ destiny: hell}}$
 
   $\tiny \color{#e3c256}{\text{➺ sins:}}$
-  $\tiny \color{#f2d36d}{\text{- an immoral life centered on pleasure (infidelity);}}$
+  
+$\tiny \color{#f2d36d}{\text{- an immoral life centered on pleasure (infidelity);}}$
 
 $\tiny \color{#f2d36d}{\text{- tyranny and the exploitation of the people;}}$
 
