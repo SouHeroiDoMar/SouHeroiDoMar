@@ -2,9 +2,15 @@
 <img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
 </picture>
 
-[![Readme Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&width=435&lines=Her%C3%B3is+do+mar%2C+nobre+povo;%2C+Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&center=true&vCenter=true&width=600&lines=Her%C3%B3is+do+mar%2C+nobre+povo;%2C+Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!" alt="Typing SVG" />
+  </a>
+</p>
 
-$\tiny \color{#833922}{\text{A Portuguesa}}$
+<p align="center">
+  $\tiny \color{#833922}{\text{A Portuguesa}}$
+</p>
 
 <div align="left">
   <picture>
