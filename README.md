@@ -2,7 +2,7 @@
 <img align= center width="1100" height="637" alt="image" src="https://github.com/user-attachments/assets/32af8a54-9dc5-4b32-a79c-df62b28f9da4" />
 </picture>
 
-[![Readme Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&width=435&lines=Her%C3%B3is+do+mar%2C+nobre+povo%2C;Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!)](https://git.io/typing-svg)
+[![Readme Typing SVG](https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&width=435&lines=Her%C3%B3is+do+mar%2C+nobre+povo%2C;+;Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!)](https://git.io/typing-svg)
 
 $\tiny \color{#833922}{\text{A Portuguesa}}$
 
@@ -29,7 +29,7 @@ $\tiny \color{#833922}{\text{A Portuguesa}}$
 
 <details>
   <summary> $\large \color{#204593}{\text{about me ๋࣭ ⭑}}$ </summary>
-  <p> $\small \color{#6793af}{\text{➺ ch/cb, geography, history, flavor frenzy gnb fan✦}}$
+  <p> $\small \color{#6793af}{\text{➺ ch/cb, geography, history, flavor frenzy and gnb fan. ✦ . OBSESSED with age of discovery and the act of the ship of hell}}$
   
   $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$, $\small \color{#111000}{\text{prussia✦}}$, $\small \color{#c2b5a1}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
  
@@ -77,9 +77,9 @@ $\tiny \color{#dcd2d6}{\text{the first of that name to rule Portugal.}}$
 
 $`\tiny \color{#dcd2d6}{\text{Here begins the exposition and argument of the work.}}`$ $\tiny \color{#dcd2d6}{\text{In this play, it is depicted that, at the very moment we breathe our last, we suddenly arrive at a river—a river we are compelled to cross—where two boats await at the landing: one bound for Paradise, and the other for Hell. Each vessel has its own captain at the prow: the boat for Paradise is steered by}}$ $\tiny \color{#89CFF0}{\text{an Angel}}$, $\tiny \color {#dcd2d6}{\text{while the boat for Hell is manned by}}$ $\tiny \color{#871F06}{\text{an infernal captain}}$ $\tiny \color {#dcd2d6}{\text{and}}$ $\tiny \color{#871F06}{\text{his}}$ $\tiny \color{#C9523B}{\text{companion.}}$
 
-$\tiny \color{#dcd2d6}{\text{Passengers:}}$ $\tiny \color{#D4AF37}{\text{A Nobleman}}$, $\tiny \color{#4549BF}{\text{a Usurer}}$, $\tiny \color{#9DD437}{\text{a Simpleton (Joane)}}$, $\tiny \color{#C48635}{\text{a Shoemaker}}$, $\tiny \color{#FFFFEBA}{\text{a Friar}}$, $\tiny \color{#CC5083}{\text{a Procuress}}$, $\tiny \color{#116B1A}{\text{a Jew,}}$ $\tiny \color{#A050CC}{\text{a Magistrate}}$ $\tiny \color{#dcd2d6}{\text{and}}$ $\tiny \color{#37D4AA}{\text{a Prosecutor}}$, $\tiny \color{#b8976e}{\text{Hanged Man,}}$ $\tiny \color{#dcd2d6}{\text{and}}$ $\tiny \color{#4588bf}{\text{four Knights.}}$
+$\tiny \color{#dcd2d6}{\text{Passengers:}}$ $\tiny \color{#D4AF37}{\text{A Nobleman (Dom Anrique)}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#4549BF}{\text{a Usurer}}$ $\tiny \color{#dcd2d6}{\text{,}$$ $\tiny \color{#9DD437}{\text{a Simpleton (Joane)}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#C48635}{\text{a Shoemaker (Joãonantão}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#FFFFEBA}{\text{a Friar}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#CC5083}{\text{a Procuress}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#116B1A}{\text{a Jew}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#A050CC}{\text{a Magistrate}}$ $\tiny \color{#dcd2d6}{\text{and}}$ $\tiny \color{#37D4AA}{\text{a Prosecutor}}$ $\tiny \color{#dcd2d6}{\text{,}}$ $\tiny \color{#b8976e}{\text{Hanged Man}}$ $\tiny \color{#dcd2d6}{\text{and}}$ $\tiny \color{#4588bf}{\text{four Knights}}$ $\tiny \color{#dcd2d6}{\text{.}}$
 
-$\small \color{#a58a85}{\text{The first interlocutor is a}}$ $\tiny \color{#D4AF37}{\text{nobleman}}$, $\tiny \color{#a58a85}{\text{accompanied by a page who carries}}$ $\tiny \color{#D4AF37}{\text{the train of his cloak and a high-backed chair}}$. $\tiny \color{#871F06}{\text{The captain of the infernal vessel}}$ $`\tiny \color{#a58a85}{\text{begins speaking before}}`$ $\tiny \color{#D4AF37}{\text{the nobleman}}$ $\tiny \color{#a58a85}{\text{arrives}}$:
+$\small \color{#a58a85}{\text{The first interlocutor is}}$ $\tiny \color{#D4AF37}{\text{a Nobleman}}$ $\small \color{#a58a85}{\text{,}}$ $\tiny \color{#a58a85}{\text{accompanied by a page who carries}}$ $\tiny \color{#D4AF37}{\text{the train of his cloak and a high-backed chair}}$ $\small \color{#a58a85}{\text{.}}$ $\tiny \color{#871F06}{\text{The captain of the infernal vessel}}$ $`\tiny \color{#a58a85}{\text{begins speaking before}}`$ $\tiny \color{#D4AF37}{\text{the nobleman}}$ $\tiny \color{#a58a85}{\text{arrives}}$ $\small \color{#a58a85}{\text{:}}$
 
 <!-- Scene 1: Opening (Synced Diabo & Companheiro) -->
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=871F06&width=720&lines=To+the+boat%2C+to+the+boat%2C+houl%C3%A1%21;for+we+have+a+fair+tide%21+-+Now+bring+the+cart+astern%21;+;Go+you+muitieram%C3%A1%2C;and+taut+that+tackle;and+clear+that+bench%2C;for+the+folk+who+will+come.;To+the+boat%2C+to+the+boat%2C+hu-u%21;Quickly%2C+for+it+wants+to+go%21;Oh%2C+what+a+time+to+depart%2C;praises+to+Beelzebub%21+-+Now%2C+up%21+what+are+you+doing%3F;Clear+out+all+that+bed%21;+;Lower+aram%C3%A1+that+ass%21;Make+that+sheet+line+quick;and+let+go+that+halyard.;+;Oh%2C+what+a+caravel+this+is%21;Put+up+flags%2C+for+it+is+a+feast.;Yardarm+high%21+Anchor+a-peak%21" alt="Diabo - Scene 1" />
@@ -87,7 +87,7 @@ $\small \color{#a58a85}{\text{The first interlocutor is a}}$ $\tiny \color{#D4AF
 
 $\scriptsize \color{#833922}{\text{SCENE 1}}$ $\scriptsize \color{#871F06}{\text{Diabo (Satan/Demon)}}$ $\scriptsize \color{#833922}{\text{and}}$ $\scriptsize \color{#C9523B}{\text{Companheiro (Satan's/Demon's companion)}}$
 
-$\small \color{#734a41}{\text{The}}$ $\small \color{#D4AF37}{\text{nobleman arrives}}$ $\small \color{#734a41}{\text{, approaching the infernal boat.}}$
+$\small \color{#a58a85}{\text{The}}$ $\small \color{#D4AF37}{\text{nobleman arrives}}$ $\small \color{#a58a85}{\text{, approaching the infernal boat.}}$
 
 <!-- Scene 2: Fidalgo (Diabo Synced After Anjo's Final Speech Line - 227 Equal Steps) -->
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=871F06&width=780&lines=O+mighty+Dom+Anrique%2C;do+you+come+here%3F...;What+thing+is+this%3F...;+;+;It+goes+to+the+lost+island%2C;and+must+depart+right+now.;+;My+lord%2C+at+your+service.;+;Because+you+see+it+from+outside.;+;To+hell%2C+my+lord.;+;What%3F...+And+do+you+mock+here+too%3F;+;+;I+see+you+in+a+fit+state+to+go+to+our+quay...;+;In+what+do+you+hope+to+find+shelter%3F;+;Who+always+prays+for+you%3F%21..+Hi%2C+hi%2C+hi%2C+hi%2C+hi%2C+hi%2C+hi%21...;And+you+lived+at+your+pleasure%2C;thinking+to+find+safety+here;because+they+pray+for+you+there%3F%21...;Embark+-+or+embark...;for+you+must+go+at+the+very+last%21;Order+the+chair+to+be+brought%2C;for+so+passed+your+father.;+;Go+or+come%21+Embark+quickly%21;According+to+what+you+chose+there%2C;so+content+yourselves+here.;Since+you+have+already+passed+death%2C;you+must+cross+the+river.;+;No%2C+my+lord%2C+for+this+one+you+chartered%2C;and+before+you+expired;you+gave+me+a+sign+right+away.;+;Of+what+you+pleased+yourselves+with.;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;;+;+;+;+;+;+To+the+boat%2C+to+the+boat%2C+lords%21;Oh%21+what+a+tide+so+of+silver%21;A+little+wind+that+kills;and+valiant+rowers%21;V%C3%B3s+me+veniredes+a+la+mano%2C;a+la+mano+me+veniredes.;+;+;+;+;+;+;+;+;+;+;Embark%2C+your+sweetness%2C;for+here+we+shall+understand+each+other...;You+will+take+a+pair+of+oars%2C;we+shall+see+how+you+row%2C;and%2C+arriving+at+our+quay%2C;we+shall+all+serve+you+well.;+;+;+;+;That+she+wants+to+die+for+you%3F%21...;+;O+lovesick+fool%2C;the+greatest+I+ever+saw%21...;+;+;How+many+lies+you+read%2C;and+you...+dead+with+pleasure%21...;+;+;So+may+you+live%2C+amen%2C;as+she+had+love+for+you%21;+;Well+while+you+were+expiring%2C;she+was+flirting;with+another+of+lesser+worth.;+;+;And+she%2C+not+to+see+you%2C;will+hurl+herself+from+a+hilltop%21;How+much+she+prayed+today%2C;among+her+shrieks+and+screams%2C;was+to+give+infinite+thanks;to+whoever+freed+her+from+you.;+;+Is+there+no+weeping+of+joy+here%3F..;+;Her+mother+taught+them+to+her...;Enter%2C+my+lord%2C+enter:;There+is+the+plank%21+Set+foot...;+;Now%2C+lord%2C+rest%2C;stroll+and+sigh.;Meanwhile+more+folk+will+come.;+;+;You+(Chair+Boy+/+Page+)+do+not+enter+here%21+Get+away+from+there%21;The+chair+is+superfluous+here;a+thing+that+was+in+the+church;must+not+embark+here.;Here+they+will+give+it+to+him+of+ivory%2C;inlaid+with+sorrows%2C;with+such+kinds+of+workmanship%2C;that+he+will+be+out+of+his+mind...;To+the+boat%2C+to+the+boat%2C+good+folk%2C;for+we+want+to+set+sail%21;Bring+it+near%21+Bring+it+near%21;Many+and+willingly%21;Oh%21+what+a+mighty+boat%21+;+" alt="Diabo - Fidalgo Scene" />
@@ -95,3 +95,18 @@ $\small \color{#734a41}{\text{The}}$ $\small \color{#D4AF37}{\text{nobleman arri
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2600&pause=900&color=89CFF0&width=780&lines=+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;What+do+you+want%3F;+;+;+;+;+;This+is+it%3B+what+do+you+seek%3F;+;+;+;+;Tyranny+does+not+embark;in+this+divine+skiff.;+;+;For+your+fantasy;very+narrow+is+this+boat.;+;+;+;+;You+do+not+come+in+such+a+manner;as+to+enter+this+ship.;That+other+one+goes+more+empty:;the+chair+will+enter;and+the+rear+will+fit;and+all+your+lordship.;You+will+go+there+more+spaciously%2C;you+and+your+lordship%2C;minding+the+tyranny;of+the+poor+complaining+folk.;And+because%2C+out+of+generosity%2C;you+despised+the+lowly%2C;you+will+find+yourself+so+much+less;the+more+haughty+you+were.;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+;+" alt="Anjo - Fidalgo Scene" />
 
 $\scriptsize \color{#833922}{\text{SCENE 2}}$ $\scriptsize \color{#871F06}{\text{Diabo}}$ $\scriptsize \color{#833922}{\text{,}}$ $\scriptsize \color{#D4AF37}{\text{Fidalgo (Nobleman)}}$ $\scriptsize \color{#833922}{\text{and}}$ $\scriptsize \color{#89CFF0}{\text{Anjo (Angel)}}$
+
+<details>
+  <summary> $\large \color{#D4AF37}{\text{Fidalgo's/Nobleman's destiny and sins}$ </summary>
+  <p> $\tiny \color{#deba45}{\text{➺ destiny: hell}}$
+
+  $\tiny \color{#deba45}{\text{➺ sins:}}$
+  $\tiny \color{#f2d36d}{\text{- an immoral life centered on pleasure (infidelity);}}$
+
+$\tiny \color{#f2d36d}{\text{- tyranny and the exploitation of the people;}}$
+
+$\tiny \color{#f2d36d}{\text{- excessive vanity and pride stemming from one’s noble status;}}$
+
+$\tiny \color{#f2d36d}{\text{- a troubled religious conscience.}}$
+</p>
+</details>
