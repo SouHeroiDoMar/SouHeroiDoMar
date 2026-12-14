@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&center=true&vCenter=true&width=600&lines="Her%C3%B3is+do+mar%2C+nobre+povo+;%2CNa%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=36&color=350003&center=true&vCenter=true&width=600&lines=Her%C3%B3is+do+mar%2C+nobre+povo%2C;Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal%21%2C;Entre+as+brumas+da+mem%C3%B3ria%2C;%C3%93+P%C3%A1tria+sente-se+a+voz;Dos+teus+egr%C3%A9gios+av%C3%B3s%2C;Que+h%C3%A1+de+guiar-te+%C3%A0+vit%C3%B3ria%21%2C;%C3%80s+armas%2C+%C3%A0s+armas%21%2C;Sobre+a+terra%2C+sobre+o+mar%2C;%C3%80s+armas%2C+%C3%A0s+armas%21;Pela+P%C3%A1tria+lutar%2C;Contra+os+canh%C3%B5es+marchar%2C+marchar%21%2C;Desfralda+a+invicta+Bandeira%2C;%C3%80+luz+viva+do+teu+c%C3%A9u%21%2C;Brade+a+Europa+%C3%A0+terra+inteira%3A;Portugal+n%C3%A3o+pereceu%21%2C;Beija+o+solo+teu+jucundo;O+Oceano%2C+a+rugir+d%27+amor%2C;E+teu+bra%C3%A7o+vencedor;Deu+mundos+novos+ao+Mundo%21%2C;%C3%80s+armas%2C+%C3%A0s+armas%21%2C;Sobre+a+terra%2C+sobre+o+mar%2C;%C3%80s+armas%2C+%C3%A0s+armas%21;Pela+P%C3%A1tria+lutar%2C;Contra+os+canh%C3%B5es+marchar%2C+marchar%21%2C;Saudai+o+Sol+que+desponta;Sobre+um+ridente+porvir%2C;Seja+o+eco+de+uma+afronta;O+sinal+do+ressurgir.%2C;Raios+dessa+aurora+forte;S%C3%A3o+como+beijos+de+m%C3%A3e%2C;Que+nos+guardam%2C+nos+sust%C3%AAm%2C;Contra+as+inj%C3%BArias+da+sorte.%2C;%C3%80s+armas%2C+%C3%A0s+armas%21%2C;Sobre+a+terra%2C+sobre+o+mar%2C;%C3%80s+armas%2C+%C3%A0s+armas%21;Pela+P%C3%A1tria+lutar%2C;Contra+os+canh%C3%B5es+marchar%2C+marchar%21" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  $\tiny \color{#833922}{\text{starting verses of A Portuguesa}}$
+  $\tiny \color{#833922}{\text{A Portuguesa}}$
 </p>
 
 <div align="left">
