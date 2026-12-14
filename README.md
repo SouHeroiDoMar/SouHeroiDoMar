@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&center=true&vCenter=true&width=600&lines=Her%C3%B3is+do+mar%2C+nobre+povo+;+;+;%2C+Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=36&color=350003&center=true&vCenter=true&width=600&lines=Her%C3%B3is+do+mar%2C+nobre+povo+;%2C+Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal!" alt="Typing SVG" />
   </a>
 </p>
 
