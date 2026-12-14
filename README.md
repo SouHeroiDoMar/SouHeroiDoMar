@@ -78,7 +78,7 @@
 <img align=center width="1100" height="547" alt="image" src="https://github.com/user-attachments/assets/307edeba-b001-4ae7-bdac-1bcd70271816" />
 
 
-$\huge \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente}}$
+$\HUGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente}}$
 
 $\tiny \color{#dcd2d6}{\text{A morality play composed by Gil Vicente for the most serene and devoutly Catholic Queen Leonor—our sovereign—and performed by her command before the powerful prince and most exalted King Manuel}}$
 $\tiny \color{#dcd2d6}{\text{the first of that name to rule Portugal.}}$
