@@ -49,7 +49,8 @@
 
  <picture>
   <img align=right width="247" height="321" alt="image" src="https://github.com/user-attachments/assets/26389f89-aafc-44c4-a821-92bf42f48c1f" />
-
+ </picture>
+ 
 <details>
   <summary> $\large \color{#46583b}{\text{links and ways to interact with me ◛}}$ </summary>
   <p> $\small \color{#a7b09d}{\text{➺ discord: therealsatomi✦}}$
