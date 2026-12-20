@@ -48,7 +48,7 @@
 </details>
  
 <details>
-  <summary> $\large \color{#46583b}{\text{links and ways to interact with me ◛}}$ </summary>
+  <summary> $\large \color{#46583b}{\text{links◛}}$ </summary>
   <p> $\small \color{#a7b09d}{\text{➺ discord: therealsatomi✦}}$
   
   $\small \color{#a7b09d}{\text{➺ strawpage:}}$ https://thekingdomofportugal.straw.page
