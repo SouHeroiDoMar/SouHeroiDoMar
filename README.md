@@ -75,10 +75,6 @@
   <p>
 </details>
 
- <picture>
-  <img align=right width="247" height="321" alt="image" src="https://github.com/user-attachments/assets/26389f89-aafc-44c4-a821-92bf42f48c1f" />
- </picture>
-
 <img align=center width="1100" height="547" alt="image" src="https://github.com/user-attachments/assets/307edeba-b001-4ae7-bdac-1bcd70271816" />
 
 $\HUGE \color{#a58a85}{\text{The Act of the Ship of Hell by Gil Vicente (wip)}}$
