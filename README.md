@@ -46,10 +46,6 @@
 />
 </p>
 </details>
-
- <picture>
-  <img align=right width="247" height="321" alt="image" src="https://github.com/user-attachments/assets/26389f89-aafc-44c4-a821-92bf42f48c1f" />
- </picture>
  
 <details>
   <summary> $\large \color{#46583b}{\text{links and ways to interact with me ◛}}$ </summary>
@@ -78,6 +74,10 @@
 <img width="348" height="104" alt="{7046EC28-C80B-4279-A11B-E34A6C136D98}" src="https://github.com/user-attachments/assets/245598f7-4ae2-4b95-a4d8-176eecdcfcd7" />
   <p>
 </details>
+
+ <picture>
+  <img align=right width="247" height="321" alt="image" src="https://github.com/user-attachments/assets/26389f89-aafc-44c4-a821-92bf42f48c1f" />
+ </picture>
 
 <img align=center width="1100" height="547" alt="image" src="https://github.com/user-attachments/assets/307edeba-b001-4ae7-bdac-1bcd70271816" />
 
