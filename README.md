@@ -59,11 +59,7 @@
 </p>
 </details>
 
-<details>
-  <summary> $\large \color{#7f672a}{\text{DNI ⚠︎}}$ </summary>
-  <p> $\scriptsize \color{#afa783}{\text{➺ ！！！pedos, groomers, inc.st, dark shippers, FrUK and SpaPort (just dont mention), problematic people, trolls, homo/xeno/transphobes, racists, mysogynists, misandrists, just a basic dni criteria}}$
-</p>
-</details>
+$\large \color{#7f672a}{\text{BASIC DNI CRITERIA ⚠︎}}$
 
 <details>
   <summary> $\large \color{#e2e2e2}{\text{nominations 🎖}}$ </summary>
