@@ -63,7 +63,7 @@ $\large \color{#7f672a}{\text{BASIC DNI CRITERIA ⚠︎}}$
 
 <details>
   <summary> $\large \color{#e2e2e2}{\text{nominations 🎖}}$ </summary>
- $\color{#e8e8e8}{\text{idk what happened to my tempest nomination. accounts in order @pt-everypony and @pt-fandom ♥︎ TYSM!}}$
+ $\color{#e8e8e8}{\text{Portugal in 2 accounts . in order [@pt-everypony ](https://github.com/pt-everypony) and [@pt-fandom](https://github.com/pt-fandom) ♥︎ TYSM!}}$
  <picture>
 <img align= left width="654" height="61" alt="{9C4EE98B-2011-407F-AB3D-DFDC0C8FDCB6}" src="https://github.com/user-attachments/assets/f974a65a-8692-461c-bac0-376c9d1b39b7" />
 <picture>
