@@ -43,8 +43,10 @@
 </p>
 </details>
 
-$\large \color{#b82e4c}{\text{BASIC DNI CRITERIA ⚠︎}}$
-
+<details>
+  <summary> $\large \color{#b82e4c}{\text{BASIC DNI CRITERIA ⚠︎ + unrelated note}}$ </summary>
+<p> $\small \color {#c43d5a}{\text{I am not your friend if you only friended me because of my skins or you randomly stopped speaking to me}}$
+  
 <details>
   <summary> $\large \color{#9c1f32}{\text{nominations 🎖}}$ </summary>
  $\color{#a12b3d}{\text{Portugal in 2 accounts ♥︎ TYSM!}}$
