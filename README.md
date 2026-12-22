@@ -1,5 +1,6 @@
 <picture>
 <img align=center width="1000" height="809" alt="image" src="https://github.com/user-attachments/assets/5a758a19-d3ef-4b50-ad5d-b99ee02a19ad" />
+</picture>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -29,7 +30,7 @@
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/d16630c3-0dac-496a-a259-86439b8ff0c4" />
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/178d44a4-f0b4-4889-81bc-a27c3d68d115" />
 </picture>
-</div>+
+</div>
 
 <details>
   <summary> $\large \color{#e3467d}{\text{about me ๋࣭ ⭑}}$ </summary>
@@ -40,8 +41,7 @@
   $\small \color{#f05d91}{\text{➺ portuguese ; minor✦}}$ 
  
  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/bac76d5f-0a94-4dda-825d-b74aa0cc8c5f" />
-  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/75bb62f0-19fa-4f2a-847f-abe3d93cb561"
-/>
+  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/75bb62f0-19fa-4f2a-847f-abe3d93cb561"/>
 </p>
 </details>
 
