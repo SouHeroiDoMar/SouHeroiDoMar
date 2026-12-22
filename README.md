@@ -51,7 +51,8 @@
   
   $\small \color {#c43d5a}{\text{I am not your friend if you try anything sexual (grooming, erp) with me.}}$
 </p>
-  
+</details>
+
 <details>
   <summary> $\large \color{#9c1f32}{\text{nominations 🎖}}$ </summary>
  $\color{#a12b3d}{\text{Portugal in 2 accounts ♥︎ TYSM!}}$
