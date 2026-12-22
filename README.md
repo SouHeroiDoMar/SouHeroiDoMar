@@ -36,7 +36,7 @@
   <summary> $\large \color{#204593}{\text{about me ๋࣭ ⭑}}$ </summary>
   <p> $\small \color{#6793af}{\text{➺ ch/cb, geography, history, flavor frenzy and gnb fan. ✦ . OBSESSED with age of discovery and the act of the ship of hell}}$
   
-  $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$ $\small \color{#6793af}{\text{,}}$ $\small \color{#111000}{\text{prussia✦}}$ $\small \color{#6793af}{\text{,}}$ $\small \color{#c2b5a1}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
+  $\small \color{#4e0500}{\text{➺ portugal (HEAVYKIN)✦}}$ $\small \color{#6793af}{\text{,}}$ $\small \color{#0a1202}{\text{prussia✦}}$ $\small \color{#6793af}{\text{,}}$ $\small \color{#edd3dd}{\text{ahe✦}}$ $\color{#4372a9}{\text{fictkin ๋࣭ ⭑}}$ 
  
   $\small \color{#6793af}{\text{➺ portuguese ; minor✦}}$ 
  
