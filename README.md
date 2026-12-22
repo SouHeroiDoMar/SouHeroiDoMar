@@ -45,7 +45,7 @@
 
 <details>
   <summary> $\large \color{#b82e4c}{\text{BASIC DNI CRITERIA ⚠︎ + unrelated note}}$ </summary>
-<p> $\small \color {#c43d5a}{\text{I am not your friend if you only friended me because of my skins or you randomly stopped speaking to me}}$
+<p> $\small \color {#c43d5a}{\text{I am not your friend if you only friended me because of my skins or you randomly stopped speaking to me. I am not your friend once I find out you did something illegal/morally wrong. I am not your friend if you try anything with me.}}$
   
 <details>
   <summary> $\large \color{#9c1f32}{\text{nominations 🎖}}$ </summary>
