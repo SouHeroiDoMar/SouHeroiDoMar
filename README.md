@@ -28,6 +28,8 @@
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/4ff9f3a3-20f2-4d8a-a63d-85a06647db85" />
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/d16630c3-0dac-496a-a259-86439b8ff0c4" />
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/178d44a4-f0b4-4889-81bc-a27c3d68d115" />
+</picture>
+</div>+
 
 <details>
   <summary> $\large \color{#e3467d}{\text{about me ๋࣭ ⭑}}$ </summary>
@@ -67,7 +69,5 @@ $\large \color{#b82e4c}{\text{BASIC DNI CRITERIA ⚠︎}}$
 <img width="348" height="104" alt="{7046EC28-C80B-4279-A11B-E34A6C136D98}" src="https://github.com/user-attachments/assets/245598f7-4ae2-4b95-a4d8-176eecdcfcd7" />
   <p>
 </details>
-</picture>
-</div>
 
 <img align=center width="1100" height="547" alt="image" src="https://github.com/user-attachments/assets/307edeba-b001-4ae7-bdac-1bcd70271816" />
