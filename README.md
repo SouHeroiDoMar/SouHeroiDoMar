@@ -14,21 +14,7 @@
 
 <div align=center>
 <picture>
-<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/93b368fe-1440-4f4c-bedf-b90dbd27bedd" />
-<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/b1fdf5eb-c922-4337-93d5-21398b45d911" />
-<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/d3e6bfee-2e04-4f1e-a30a-a799c0e918e5" />
-<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/cfdf9d12-f42c-47d9-93b3-66b73d14ad7b" />
-<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/12d753b4-3e33-44bb-88fe-864dcb98c7b6" />
-<img width="36" height="36" alt="image" src="https://github.com/user-attachments/assets/550eadc3-6dcb-4041-92c0-b4ba81c787ff" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/2b5f62d7-802e-456a-94cb-587bfae49eab" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/acf73975-f3e6-4a78-aa94-a9d81d2698cc" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/4f2d0924-bea3-4359-bcd2-b0f490dc4b65" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/12ada87f-d5eb-4882-86b2-016e2862beb2" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/198deadb-638b-4d92-acc4-6c6067171334" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/474661df-b8c4-4080-8680-ff0d392bd4f1" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/4ff9f3a3-20f2-4d8a-a63d-85a06647db85" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/d16630c3-0dac-496a-a259-86439b8ff0c4" />
-<img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/178d44a4-f0b4-4889-81bc-a27c3d68d115" />
+<img width="908" height="58" alt="image" src="https://github.com/user-attachments/assets/9c7d4d89-4098-4260-a716-01dab5d77586" />
 </picture>
 </div>
 
