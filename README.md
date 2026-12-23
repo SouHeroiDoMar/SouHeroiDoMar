@@ -1,5 +1,5 @@
 <picture>
-<img align=center width="1000" height="809" alt="image" src="https://github.com/user-attachments/assets/f2fdfa97-c5d3-4a0d-a1a7-bc42cefdb6db" />
+<img align=center width="950" height="809" alt="image" src="https://github.com/user-attachments/assets/f07e6244-d2e9-4c72-8621-b45904747261" />
 </picture>
 
 <p align="center">
@@ -59,8 +59,8 @@
 [@pt-everypony ](https://github.com/pt-everypony) and [@pt-fandom](https://github.com/pt-fandom) 
  <picture>
 <img align= left width="654" height="61" alt="{9C4EE98B-2011-407F-AB3D-DFDC0C8FDCB6}" src="https://github.com/user-attachments/assets/f974a65a-8692-461c-bac0-376c9d1b39b7" />
-<picture>
 <img width="348" height="104" alt="{7046EC28-C80B-4279-A11B-E34A6C136D98}" src="https://github.com/user-attachments/assets/245598f7-4ae2-4b95-a4d8-176eecdcfcd7" />
+</picture>
   <p>
 </details>
 
