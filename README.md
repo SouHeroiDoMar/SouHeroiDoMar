@@ -238,7 +238,7 @@ $\large \color{#eed967}{\text{nominations 🎖}}$
 
  $\small \color{#edd581}{\text{nominating for more!}}$
 
- $\large \color{#edd581}{\text{pls let me know on my oncoming atabook or my straw!}}$
+ $\large \color{#edd581}{\text{pls let me know more AVAILABLE nominating accounts on my oncoming atabook or my straw!}}$
 
  <u>[everypony](https://github.com/pt-everypony)</u>
 
@@ -248,7 +248,7 @@ $\large \color{#eed967}{\text{nominations 🎖}}$
 <img align= "right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/fbdaa3e6-9820-42e5-bfd7-dcf520a92e47" />
 <img align= "right" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/55aca196-ce5c-472e-bc0d-2e2cdc212ecd" />
 <img align= "right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/76cb300b-6309-4439-9a7b-ea6a71ddbbb0" />
-<img align= "right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/15eade9e-3e44-4c75-937d-26824618564f" />
+<img align= "right" width="220" height="140" alt="image" src="https://github.com/user-attachments/assets/15eade9e-3e44-4c75-937d-26824618564f" />
 </picture>
 
 <p align=left>
