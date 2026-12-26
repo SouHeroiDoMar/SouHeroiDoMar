@@ -1,67 +1,272 @@
-<picture>
-<img align=center width="950" height="809" alt="image" src="https://github.com/user-attachments/assets/f07e6244-d2e9-4c72-8621-b45904747261" />
-</picture>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=36&color=c9183c&center=true&vCenter=true&width=600&lines=Her%C3%B3is+do+mar%2C+nobre+povo%2C;Na%C3%A7%C3%A3o+valente%2C+imortal%2C;Levantai+hoje+de+novo;O+esplendor+de+Portugal%21%2C;Entre+as+brumas+da+mem%C3%B3ria%2C;%C3%93+P%C3%A1tria+sente-se+a+voz;Dos+teus+egr%C3%A9gios+av%C3%B3s%2C;Que+h%C3%A1+de+guiar-te+%C3%A0+vit%C3%B3ria%21%2C;%C3%80s+armas%2C+%C3%A0s+armas%21%2C;Sobre+a+terra%2C+sobre+o+mar%2C;%C3%80s+armas%2C+%C3%A0s+armas%21;Pela+P%C3%A1tria+lutar%2C;Contra+os+canh%C3%B5es+marchar%2C+marchar%21%2C;Desfralda+a+invicta+Bandeira%2C;%C3%80+luz+viva+do+teu+c%C3%A9u%21%2C;Brade+a+Europa+%C3%A0+terra+inteira%3A;Portugal+n%C3%A3o+pereceu%21%2C;Beija+o+solo+teu+jucundo;O+Oceano%2C+a+rugir+d%27+amor%2C;E+teu+bra%C3%A7o+vencedor;Deu+mundos+novos+ao+Mundo%21%2C;%C3%80s+armas%2C+%C3%A0s+armas%21%2C;Sobre+a+terra%2C+sobre+o+mar%2C;%C3%80s+armas%2C+%C3%A0s+armas%21;Pela+P%C3%A1tria+lutar%2C;Contra+os+canh%C3%B5es+marchar%2C+marchar%21%2C;Saudai+o+Sol+que+desponta;Sobre+um+ridente+porvir%2C;Seja+o+eco+de+uma+afronta;O+sinal+do+ressurgir.%2C;Raios+dessa+aurora+forte;S%C3%A3o+como+beijos+de+m%C3%A3e%2C;Que+nos+guardam%2C+nos+sust%C3%AAm%2C;Contra+as+inj%C3%BArias+da+sorte.%2C;%C3%80s+armas%2C+%C3%A0s+armas%21%2C;Sobre+a+terra%2C+sobre+o+mar%2C;%C3%80s+armas%2C+%C3%A0s+armas%21;Pela+P%C3%A1tria+lutar%2C;Contra+os+canh%C3%B5es+marchar%2C+marchar%21" alt="Typing SVG" />
-  </a>
+  <img src="https://vbr.nathanchung.dev/badge?page_id=YOUR-USERNAME.tourists&text=tourists&style=flat-square&lcolor=8faa71&color=fd4a37" alt="Tourists Counter" />
 </p>
 
 <p align="center">
-  $\small \color{#ebaa28}{\text{A Portuguesa}}$
+$\tiny \color{#d1d2cc}{\text{might be slightly wonky in mobile, super sorry}}$
 </p>
 
-<div align=center>
+
+<p align="center">
+$\HUGE \color{#f4b06f}{\text{Welcome to Portugal!}}$
+</p>
+
+<p align="center">
+$\HUGE \color {#d1d2cc}{\text{·̩͙།† ͝ ︶ ͝ ⏝ ͝ ︶ ͝ †། ·̩͙}}$
+</p>
+
+<p align="center">
+$\large \color{#f7e291}{\text{have a good stay!!}}$
+</p>
+
 <picture>
-<img width="908" height="58" alt="image" src="https://github.com/user-attachments/assets/9c7d4d89-4098-4260-a716-01dab5d77586" />
+<img align="right" width="258" height="365" alt="image" src="https://github.com/user-attachments/assets/7bfbace6-856b-400a-9ff9-286d3559d706" />
 </picture>
+
+<picture>
+<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/97cfe28b-98de-4320-913a-c9760c898b8b" />
+</picture>
+
+</p>
+
+</details>
 </div>
 
 <details>
-  <summary> $\large \color{#e3467d}{\text{about me ๋࣭ ⭑}}$ </summary>
-  <p> $\small \color{#f05d91}{\text{➺ ch/cb, geography, history, flavor frenzy and gnb fan. ✦ . OBSESSED with age of discovery and the act of the ship of hell}}$
-  
-  $\small \color{#9e1532}{\text{➺ portugal (HEAVYKIN)✦}}$ $\small \color{#f05d91}{\text{,}}$ $\small \color{#0a1202}{\text{prussia✦}}$ $\small \color{#f05d91}{\text{,}}$ $\small \color{#edd3dd}{\text{ahe✦}}$ $\color{#f05d91}{\text{fictkin ๋࣭ ⭑}}$ 
- 
-  $\small \color{#f05d91}{\text{➺ portuguese ; minor✦}}$ 
- 
- <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/bac76d5f-0a94-4dda-825d-b74aa0cc8c5f" />
-  <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/75bb62f0-19fa-4f2a-847f-abe3d93cb561"/>
-</p>
+<summary align="center">
+
+$\large \color{#fd4030}{\text{about me˙ . *}}$
+
+</summary>
+
+<div align="center">
+
+$\small \color{#fd6047}{\text{ch/cb, geography, history,}}$ <br />
+$\small \color{#fd6047}{\text{flavor frenzy and gnb big fan}}$<br />
+$\small \color{#fd3f30}{\text{portugal (HEAVYKIN✦)}}$ $\small \color{#fd6047}{\text{,}}$ <br />
+$\small \color{#121111}{\text{prussia✦}}$ $\small \color{#fd3f30}{\text{,}}$ $\small \color{#ebe1dd}{\text{ahe✦}}$ $\small \color{#fd6047}{\text{fictkin}}$ <br />
+$\small \color{#fd6047}{\text{portuguese ; minor . }}$
+$\small \color{#fd6047}{\text{friendly to int , dont be shy}}$
+$\small \color{#fd6047}{\text{super sorry if i act cold , some days im not in the mood}}$
+
+</div>
 </details>
 
-<details>
-  <summary> $\large \color{#c73a5d}{\text{links◛}}$ </summary>
-  <p> $\small \color{#d95072}{\text{➺ discord: therealsatomi✦}}$
-  
-  $\small \color{#d95072}{\text{➺ strawpage:}}$ https://thekingdomofportugal.straw.page
-  
-  $\small \color{#d95072}{\text{➺ prns.cc:}}$ https://en.pronouns.page/@spriggs-underdog
-
-  $\small \color{#d95072}{\text{➺ color my tree:}}$ [https://colormytree.me/2026/01M9QQYEX4ZG78HVS4PFS9V5PF](https://colormytree.me/2026/01M9QQYEX4ZG78HVS4PFS9V5PF)
-</p>
-</details>
-
-<details>
-  <summary> $\large \color{#b82e4c}{\text{BASIC DNI CRITERIA ⚠︎ + note}}$ </summary>
-<p> $\small \color {#c43d5a}{\text{I am not your friend if you only friended me because of my skins or you genuinely ignore me.}}$ 
- 
-  $\small \color {#c43d5a}{\text{I am not your friend once I find out you did something illegal/morally wrong.}}$ 
-  
-  $\small \color {#c43d5a}{\text{I am not your friend if you try anything sexual (grooming, erp) with me.}}$
-</p>
-</details>
-
-<details>
-  <summary> $\large \color{#9c1f32}{\text{nominations 🎖}}$ </summary>
- $\color{#a12b3d}{\text{Portugal in 2 accounts ♥︎ TYSM!}}$
-[@pt-everypony ](https://github.com/pt-everypony) and [@pt-fandom](https://github.com/pt-fandom) 
- <picture>
-<img align= left width="654" height="61" alt="{9C4EE98B-2011-407F-AB3D-DFDC0C8FDCB6}" src="https://github.com/user-attachments/assets/f974a65a-8692-461c-bac0-376c9d1b39b7" />
-<img width="348" height="104" alt="{7046EC28-C80B-4279-A11B-E34A6C136D98}" src="https://github.com/user-attachments/assets/245598f7-4ae2-4b95-a4d8-176eecdcfcd7" />
+<picture>
+<br clear="left" />
+<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/8450a463-dd5c-4f7f-82e1-04bf38c74723" />
+<img align="left" width="160" height="180" alt="image" src="https://github.com/user-attachments/assets/b81ef3f0-f073-4b57-aa1f-7a1f0766fc30" />
 </picture>
-  <p>
-</details>
 
-<img align=center width="1100" height="547" alt="image" src="https://github.com/user-attachments/assets/307edeba-b001-4ae7-bdac-1bcd70271816" />
+<br clear="all" />
+
+<p align="center">
+$\HUGE \color{#676eb7}{\text{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
+</p>
+
+<p align="right">
+$\HUGE \color {#d1d2cc}{\text{lets go to the meotropolitan districts!}}$
+</p>
+
+<picture>
+<img align=right width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/2439c844-3d33-4e09-9e57-bbaba6723f9e" />
+</picture>
+
+<p align="left">
+$\HUGE \color {#5c5036}{\text{LISBOA, the capital}}$ $\HUGE \color {#fef0e3}{\text{༘⋆}}$
+</p>
+
+$\large \color{#cbaa61}{\text{INT°. ⁱⁱ}}$
+
+<p align="left">
+$\small \color{#e5d059}{\text{same fandoms; mutuals}}$
+</p>
+
+<p align="left">
+$\small \color{#e5d059}{\text{same fictkins/cosplayers ; UK/Eng cosplayers/fictkins}}$
+</p>
+
+<p align="left">
+$\small \color{#e5d059}{\text{portuguese countries cosplayers/fictkins}}$
+</p>
+
+<p align="left">
+$\small \color{#e5d059}{\text{just int whenever lol unless i have dniuf/dniuid/dnuic/dni}}$
+</p>
+
+<p align="left">
+$\small \color{#e5d059}{\text{just dont be in my DNI list}}$
+</p>
+
+<picture>
+<img align="right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/aee5ccc4-ee9f-41ca-b846-b00b2f30a5f6" />
+<img align="right" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/cfa8e248-fd80-4059-b812-1ef0a6b6a093" />
+<img align="right" width="101" height="140" alt="image" src="https://github.com/user-attachments/assets/2df439f8-87ef-45df-82d9-085fa8ff0e56" />
+<img align="right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/a5cea47a-e137-4297-a50d-565d543c9fd5" />
+</picture>
+
+<p align=left>
+$\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
+</p>
+
+<picture>
+<img width="1110" height="455" alt="image" src="https://github.com/user-attachments/assets/35e30349-244b-42a5-a28a-3eb4a7eabcbb" />
+</picture>
+
+<br clear="all" />
+
+<p align="center">
+$\HUGE \color{#676eb7}{\text{︶ ⏝ ︶ ୨୧ ︶ ⏝ ︶}}$
+</p>
+
+<picture>
+<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/2a73e0d2-2d7a-470a-8fc0-4c1bd0901332" />
+</picture>
+
+<p align="right">
+$\HUGE \color {#9cac7d}{\text{PORTO, the popular}}$ $\HUGE \color {#fdf0e4}{\text{༘⋆}}$
+</p>
+
+<p align="right">
+$\large \color{#beb0ac}{\text{DNI⚠︎﹗}}$
+</p>
+
+<p align="right">
+$\small \color{#e7d8d9}{\text{basic dni criteria:}}$
+</p>
+
+<p align="right">
+$\small \color{#e7d8d9}{\text{p.dos ; groomers ; darkshippers ; creeps}}$
+</p>
+
+<p align="right">
+$\small \color{#e7d8d9}{\text{racists ; homophobes ; xenophobes ; misogynists/misandrists}}$
+</p>
+
+<p align="right">
+$\small \color{#e7d8d9}{\text{trolls unless friends}}$
+</p>
+
+<p align="right">
+$\small \color{#e7d8d9}{\text{much more, just the usual dnis}}$
+</p>
+
+<picture>
+<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/6b642ed2-df26-4e0b-9719-1e475d46b6a3" />
+<img align="left" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/2e4504b3-170c-4ba7-8194-2ad512dfd27d" />
+<img align="left" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/0de50104-381b-4d4e-82f0-05f216355e48" />
+<img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/5b5cd384-40e8-4178-b996-bf9c6acebbd1" />
+</picture>
+
+<p align=right>
+$\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶}}$
+</p>
+
+<picture>
+<img width="1100" height="455" alt="image" src="https://github.com/user-attachments/assets/526488df-5266-464a-8638-a07b283d2fc2" />
+</picture>
+
+<p align="center">
+$\HUGE \color{#676eb7}{\text{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
+</p>
+
+<p align="left">
+$\HUGE \color {#d1d2cc}{\text{lets go to the archipelagos!}}$
+</p>
+
+<picture>
+<img align="left"width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/32138b94-9b8e-4264-8b0b-737e37985aec" />
+</picture>
+
+<p align="right">
+$\HUGE \color {#6384b3}{\text{MADEIRA, the tropical}}$ $\HUGE \color {#ede750}{\text{༘⋆}}$
+</p>
+
+<p align="right">
+$\large \color{#f64a3b}{\text{links⌯⌲}}$
+</p>
+
+<p align="right">
+$\small \color{#f17c71}{\text{discord: therealsatomi}}$
+</p>
+
+<p align="right">
+$\small \color{#f17c71}{\text{strawpage (gimmicks enc):}}$ https://thekingdomofportugal.straw.page/
+</p>
+
+<p align="right">
+$\small \color{#f17c71}{\text{prns.cc:}}$ https://en.pronouns.page/@spriggs-underdog
+</p>
+
+<p align="right">
+$\small \color{#f17c71}{\text{tt (communication only):}}$ https://www.tiktok.com/@.spriggs0
+</p>
+
+<p align="right">
+$\small \color{#f17c71}{\text{atabook and rentry maybe coming soon!!}}$
+</p>
+
+<picture>
+<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/dbd6e877-c58d-482e-b503-ce768ca09781" />
+<img align="left" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/a92dd7f6-d6b7-45b9-9020-ada213c1894a" />
+<img align="left" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/25289971-afab-41b8-ad7e-db4088363960" />
+<img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/bc1177b9-31e5-4431-a7a8-cebb4c6bca42" />
+</picture>
+
+<p align=right>
+$\HUGE \color{#d1d2cc}{\text{‿‿︶︶‿۶ৎ‿︶︶‿‿︶}}$
+</p>
+
+<picture>
+<img width="1100" height="450" alt="image" src="https://github.com/user-attachments/assets/45d97409-a109-4646-b422-c931ab5af6b4" />
+</picture>
+
+<p align="center">
+$\HUGE \color{#676eb7}{\text{︶ ⏝ ︶ ୨୧ ︶ ⏝ ︶}}$
+</p>
+
+<picture>
+<img align= "right" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/9727aa23-02ea-4358-9711-8c4891f53676" />
+</picture>
+
+<p align="left">
+$\HUGE \color {#535170}{\text{AZORES, the many}}$ $\HUGE \color {#fdf2eb}{\text{༘⋆}}$
+</p>
+
+$\large \color{#eed967}{\text{nominations 🎖}}$
+ $\small \color{#edd581}{\text{Portugal in 2 accounts ♥︎ TYSM!}}$
+
+ $\small \color{#edd581}{\text{nominating for more!}}$
+
+ $\large \color{#edd581}{\text{pls let me know on my oncoming atabook or my straw!}}$
+
+ <u>[everypony](https://github.com/pt-everypony)</u>
+
+ <u>[Pony Town's Fandoms](https://github.com/pt-fandom)</u>
+
+<picture>
+<img align= "right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/fbdaa3e6-9820-42e5-bfd7-dcf520a92e47" />
+<img align= "right" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/55aca196-ce5c-472e-bc0d-2e2cdc212ecd" />
+<img align= "right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/76cb300b-6309-4439-9a7b-ea6a71ddbbb0" />
+<img align= "right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/15eade9e-3e44-4c75-937d-26824618564f" />
+</picture>
+
+<p align=left>
+$\HUGE \color{#d1d2cc}{\text{︶︶‿۶ৎ‿︶︶}}$
+</p>
+
+<picture>
+<img width="1100" height="450" alt="image" src="https://github.com/user-attachments/assets/9b8974f1-a8c1-45e0-9f47-df44d2d23a56" />
+</picture>
+
+<p align="center">
+$\HUGE \color{#676eb7}{\text{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
+</p>
+
+<p align="center">
+$\HUGE \color{#8faa71}{\text{Come again sometime soon!}}$
+</p>
+
+<p align="center">
+$\HUGE \color{#fd4a37}{\text{feel free to follow me!!}}$
+</p>
