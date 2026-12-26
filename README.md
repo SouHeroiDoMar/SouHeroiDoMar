@@ -239,7 +239,7 @@ $\large \color{#eed967}{\text{nominations 🎖}}$
 
  $\small \color{#edd581}{\text{nominating for more!}}$
 
- $\large \color{#edd581}{\text{pls let me know more AVAILABLE nominating accounts on my oncoming atabook or my straw!}}$
+ $\small \color{#edd581}{\text{pls let me know more AVAILABLE nominating accs on my oncoming atabook or my straw!}}$
 
  <u>[everypony](https://github.com/pt-everypony)</u>
 
