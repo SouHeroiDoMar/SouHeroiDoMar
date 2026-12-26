@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-$\tiny \color{#d1d2cc}{\text{might be slightly wonky in mobile, super sorry}}$
+$\tiny \color{#d1d2cc}{\text{might be wonky in mobile and light mode, super sorry}}$
 </p>
 
 
