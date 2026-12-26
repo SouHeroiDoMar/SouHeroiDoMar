@@ -66,7 +66,7 @@ $\HUGE \color{#676eb7}{\text{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌
 </p>
 
 <p align="right">
-$\HUGE \color {#d1d2cc}{\text{lets go to the meotropolitan districts!}}$
+$\HUGE \color {#d1d2cc}{\text{lets go to the metropolitan districts!}}$
 </p>
 
 <picture>
