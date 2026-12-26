@@ -44,7 +44,7 @@ $\large \color{#fd4030}{\text{about me˙ . *}}$
 $\small \color{#fd6047}{\text{ch/cb, geography, history,}}$ <br />
 $\small \color{#fd6047}{\text{flavor frenzy and gnb big fan}}$<br />
 $\small \color{#fd3f30}{\text{portugal (HEAVYKIN✦)}}$ $\small \color{#fd6047}{\text{,}}$ <br />
-$\small \color{#121111}{\text{prussia✦}}$ $\small \color{#fd3f30}{\text{,}}$ $\small \color{#ebe1dd}{\text{ahe✦}}$ $\small \color{#fd6047}{\text{fictkin}}$ <br />
+$\small \color{#4f524d}{\text{prussia✦}}$ $\small \color{#fd3f30}{\text{,}}$ $\small \color{#ebe1dd}{\text{ahe✦}}$ $\small \color{#fd6047}{\text{fictkin}}$ <br />
 $\small \color{#fd6047}{\text{portuguese ; minor . }}$
 $\small \color{#fd6047}{\text{friendly to int , dont be shy}}$
 $\small \color{#fd6047}{\text{super sorry if i act cold ,}}$
@@ -176,7 +176,7 @@ $\HUGE \color {#d1d2cc}{\text{lets go to the archipelagos!}}$
 </p>
 
 <picture>
-<img align="left" width="368" height="455" alt="image" src="https://github.com/user-attachments/assets/3faf8a8b-a493-4ab6-bcd7-3b8316e89f0b" />
+<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/3faf8a8b-a493-4ab6-bcd7-3b8316e89f0b" />
 </picture>
 
 <p align="right">
@@ -208,10 +208,10 @@ $\small \color{#f17c71}{\text{atabook and rentry maybe coming soon!!}}$
 </p>
 
 <picture>
-<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/33ba8718-fda0-4801-95df-efd7332dcb68" />
-<img align="left" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/a92dd7f6-d6b7-45b9-9020-ada213c1894a" />
-<img align="left" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/25289971-afab-41b8-ad7e-db4088363960" />
-<img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/bc1177b9-31e5-4431-a7a8-cebb4c6bca42" />
+<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b20acbcf-1119-4b52-8ffd-af0d37433e85" />
+<img align="left" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/82764e7c-a611-430e-9be6-4762110abd7f" />
+<img align="left" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/49c7aec2-f52e-4aa7-a3c9-4dbcfe9b6ab1" />
+<img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/aa59629a-6ef4-420f-90e0-2fb1501aabaf" />
 </picture>
 
 <p align=center>
@@ -219,7 +219,7 @@ $\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
 <picture>
-<img width="1100" height="450" alt="image" src="https://github.com/user-attachments/assets/45d97409-a109-4646-b422-c931ab5af6b4" />
+<img width="1100" height="455" alt="image" src="https://github.com/user-attachments/assets/18636cd6-75bb-4503-9d60-e088d64a4076" />
 </picture>
 
 <p align="center">
@@ -227,7 +227,7 @@ $\HUGE \color{#676eb7}{\text{︶ ⏝ ︶ ୨୧ ︶ ⏝ ︶}}$
 </p>
 
 <picture>
-<img align= "right" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/9727aa23-02ea-4358-9711-8c4891f53676" />
+<img align="right" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/d418b7e1-7073-4e27-a8e3-eb9fa2701d75" />
 </picture>
 
 <p align="left">
@@ -246,10 +246,10 @@ $\large \color{#eed967}{\text{nominations 🎖}}$
  $\small \color{#edd581}{\text{pls let me know more AVAILABLE nominating accs on my oncoming atabook or my straw!}}$
 
 <picture>
-<img align= "right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/fbdaa3e6-9820-42e5-bfd7-dcf520a92e47" />
-<img align= "right" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/55aca196-ce5c-472e-bc0d-2e2cdc212ecd" />
-<img align= "right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/76cb300b-6309-4439-9a7b-ea6a71ddbbb0" />
-<img align= "right" width="220" height="140" alt="image" src="https://github.com/user-attachments/assets/15eade9e-3e44-4c75-937d-26824618564f" />
+<img align= "right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e3144c46-054b-4a12-8f19-d26e96523311" />
+<img align= "right" width="140" height="140" alt="image" src="https://github.com/user-attachments/assets/349c3a1c-029d-4012-a567-cac3b9a4b854" />
+<img align= "right" width="220" height="140" alt="image" src="https://github.com/user-attachments/assets/da8f11c8-3913-4d94-bb2f-74c4cb5310cc" />
+<img align= "right" width="220" height="140" alt="image" src="https://github.com/user-attachments/assets/48ae8834-5921-41c1-94e0-4025a101ca2d" />
 </picture>
 
 <p align=center>
@@ -257,7 +257,7 @@ $\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
 <picture>
-<img width="1100" height="450" alt="image" src="https://github.com/user-attachments/assets/9b8974f1-a8c1-45e0-9f47-df44d2d23a56" />
+<img width="1100" height="455" alt="image" src="https://github.com/user-attachments/assets/9a16cbe0-fc16-4e8f-819f-43a9c4477abb" />
 </picture>
 
 <p align="center">
