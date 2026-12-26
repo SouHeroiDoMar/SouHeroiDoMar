@@ -239,11 +239,11 @@ $\large \color{#eed967}{\text{nominations 🎖}}$
 
  $\small \color{#edd581}{\text{nominating for more!}}$
 
- $\small \color{#edd581}{\text{pls let me know more AVAILABLE nominating accs on my oncoming atabook or my straw!}}$
-
- <u>[everypony](https://github.com/pt-everypony)</u>
+<u>[everypony](https://github.com/pt-everypony)</u>
 
  <u>[Pony Town's Fandoms](https://github.com/pt-fandom)</u>
+
+ $\small \color{#edd581}{\text{pls let me know more AVAILABLE nominating accs on my oncoming atabook or my straw!}}$
 
 <picture>
 <img align= "right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/fbdaa3e6-9820-42e5-bfd7-dcf520a92e47" />
