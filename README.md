@@ -20,11 +20,11 @@ $\large \color{#f7e291}{\text{have a good stay!!}}$
 </p>
 
 <picture>
-<img align="right" width="258" height="365" alt="image" src="https://github.com/user-attachments/assets/7bfbace6-856b-400a-9ff9-286d3559d706" />
+<img align= "right" width="258" height="365" alt="image" src="https://github.com/user-attachments/assets/6aaff2b0-a4f5-4bdf-a35d-11defb022a1f" />
 </picture>
 
 <picture>
-<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/97cfe28b-98de-4320-913a-c9760c898b8b" />
+<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/23777352-993d-4e71-a770-d34b92c94414" />
 </picture>
 
 </p>
@@ -55,8 +55,8 @@ $\small \color{#fd6047}{\text{some days im not in the mood}}$
 
 <picture>
 <br clear="left" />
-<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/8450a463-dd5c-4f7f-82e1-04bf38c74723" />
-<img align="left" width="160" height="180" alt="image" src="https://github.com/user-attachments/assets/b81ef3f0-f073-4b57-aa1f-7a1f0766fc30" />
+<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/7caf1e84-e614-4280-91a2-6a7cd94ce135" />
+<img width="160" height="168" alt="image" src="https://github.com/user-attachments/assets/a2b5b60e-fa0f-4fd1-928b-cfbfd9d517b7" />
 </picture>
 
 <br clear="all" />
@@ -70,7 +70,7 @@ $\HUGE \color {#d1d2cc}{\text{lets go to the metropolitan districts!}}$
 </p>
 
 <picture>
-<img align=right width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/2439c844-3d33-4e09-9e57-bbaba6723f9e" />
+<img align="right" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/910aa52a-7507-44e1-b256-f864fc3611cf" />
 </picture>
 
 <p align="left">
@@ -100,10 +100,10 @@ $\small \color{#e5d059}{\text{just dont be in my DNI list}}$
 </p>
 
 <picture>
-<img align="right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/aee5ccc4-ee9f-41ca-b846-b00b2f30a5f6" />
-<img align="right" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/cfa8e248-fd80-4059-b812-1ef0a6b6a093" />
-<img align="right" width="101" height="140" alt="image" src="https://github.com/user-attachments/assets/2df439f8-87ef-45df-82d9-085fa8ff0e56" />
-<img align="right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/a5cea47a-e137-4297-a50d-565d543c9fd5" />
+<img align="right" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/28da14cd-6ac0-4259-9670-ce429c940f36" />
+<img align="right" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/3f3b42ef-6a3c-4b90-800d-f60f44e11d9f" />
+<img align="right" width="101" height="140" alt="image" src="https://github.com/user-attachments/assets/8cd8de68-751c-4801-8fc1-10737ed6b4d2" />
+<img align="right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/26c0e84c-39ad-4206-8f79-a4845102e2e6" />
 </picture>
 
 <p align=center>
@@ -111,7 +111,7 @@ $\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
 <picture>
-<img width="1110" height="455" alt="image" src="https://github.com/user-attachments/assets/35e30349-244b-42a5-a28a-3eb4a7eabcbb" />
+<img width="1100" height="455" alt="image" src="https://github.com/user-attachments/assets/73b01c50-5722-42a3-821d-90a5c7cd72be" />
 </picture>
 
 <br clear="all" />
@@ -121,7 +121,7 @@ $\HUGE \color{#676eb7}{\text{︶ ⏝ ︶ ୨୧ ︶ ⏝ ︶}}$
 </p>
 
 <picture>
-<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/2a73e0d2-2d7a-470a-8fc0-4c1bd0901332" />
+<img align="left" width="368" height="210" alt="image" src="https://github.com/user-attachments/assets/483c3834-e637-4abc-86a1-f1e5511f20de" />
 </picture>
 
 <p align="right">
@@ -153,7 +153,7 @@ $\small \color{#e7d8d9}{\text{much more, just the usual dnis}}$
 </p>
 
 <picture>
-<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/6b642ed2-df26-4e0b-9719-1e475d46b6a3" />
+<img align="left" width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/90eabc84-c7f1-47d5-b873-4ba4cb300fea" />
 <img align="left" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/2e4504b3-170c-4ba7-8194-2ad512dfd27d" />
 <img align="left" width="112" height="140" alt="image" src="https://github.com/user-attachments/assets/0de50104-381b-4d4e-82f0-05f216355e48" />
 <img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/5b5cd384-40e8-4178-b996-bf9c6acebbd1" />
