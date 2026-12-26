@@ -47,7 +47,8 @@ $\small \color{#fd3f30}{\text{portugal (HEAVYKIN✦)}}$ $\small \color{#fd6047}{
 $\small \color{#121111}{\text{prussia✦}}$ $\small \color{#fd3f30}{\text{,}}$ $\small \color{#ebe1dd}{\text{ahe✦}}$ $\small \color{#fd6047}{\text{fictkin}}$ <br />
 $\small \color{#fd6047}{\text{portuguese ; minor . }}$
 $\small \color{#fd6047}{\text{friendly to int , dont be shy}}$
-$\small \color{#fd6047}{\text{super sorry if i act cold , some days im not in the mood}}$
+$\small \color{#fd6047}{\text{super sorry if i act cold ,}}$
+$\small \color{#fd6047}{\text{some days im not in the mood}}$
 
 </div>
 </details>
@@ -105,7 +106,7 @@ $\small \color{#e5d059}{\text{just dont be in my DNI list}}$
 <img align="right" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/a5cea47a-e137-4297-a50d-565d543c9fd5" />
 </picture>
 
-<p align=left>
+<p align=center>
 $\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
@@ -158,8 +159,8 @@ $\small \color{#e7d8d9}{\text{much more, just the usual dnis}}$
 <img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/5b5cd384-40e8-4178-b996-bf9c6acebbd1" />
 </picture>
 
-<p align=right>
-$\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶}}$
+<p align=center>
+$\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
 <picture>
@@ -213,8 +214,8 @@ $\small \color{#f17c71}{\text{atabook and rentry maybe coming soon!!}}$
 <img align="left" width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/bc1177b9-31e5-4431-a7a8-cebb4c6bca42" />
 </picture>
 
-<p align=right>
-$\HUGE \color{#d1d2cc}{\text{‿‿︶︶‿۶ৎ‿︶︶‿‿︶}}$
+<p align=center>
+$\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
 <picture>
@@ -251,8 +252,8 @@ $\large \color{#eed967}{\text{nominations 🎖}}$
 <img align= "right" width="220" height="140" alt="image" src="https://github.com/user-attachments/assets/15eade9e-3e44-4c75-937d-26824618564f" />
 </picture>
 
-<p align=left>
-$\HUGE \color{#d1d2cc}{\text{︶︶‿۶ৎ‿︶︶}}$
+<p align=center>
+$\HUGE \color{#d1d2cc}{\text{‿︶‿‿︶︶‿۶ৎ‿︶︶‿‿︶‿}}$
 </p>
 
 <picture>
