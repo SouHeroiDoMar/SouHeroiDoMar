@@ -235,11 +235,15 @@ $\HUGE \color {#535170}{\text{AZORES, the many}}$ $\HUGE \color {#fdf2eb}{\text{
 </p>
 
 $\large \color{#eed967}{\text{nominations 🎖}}$
- $\small \color{#edd581}{\text{Portugal in 2 accounts ♥︎ TYSM!}}$
+ $\small \color{#edd581}{\text{Portugal in 3 accounts ♥︎ TYSM!}}$
+
+  $\small \color{#edd581}{\text{biggest portuk shipper in 1 account ♥︎ TYSM!}}$
 
  $\small \color{#edd581}{\text{nominating for more!}}$
 
 <u>[everypony](https://github.com/pt-everypony)</u>
+
+<u>[Royaltown (my nominating acc)](https://github.com/royal-town)</u>
 
  <u>[Pony Town's Fandoms](https://github.com/pt-fandom)</u>
 
