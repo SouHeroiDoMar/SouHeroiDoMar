@@ -13,11 +13,11 @@ $\small \color{#860102}{\text{portuguese minor}}$
 </p>
 
 <p align=center>
-$\small \color{#a01012}{\text{portugal heavykin, prussia, ahe (countryhumans/balls), berdly (deltarune), flan, eggnog, levelvethan (flavor frenzy) fictkin}}$
+$\small \color{#a01012}{\text{portugal heavykin, prussia, ahe (countryhumans/balls), berdly (deltarune), flan, eggnog, levelvethan (flavor frenzy), splicer (crazy stairs) fictkin}}$
 </p>
 
 <p align=center>
-$\small \color{#c20102}{\text{ch/cb. flavor frenzy, gnb, history, geography, ptv (and other music with his genre), insects/bugs big fan}}$
+$\small \color{#c20102}{\text{ch/cb. flavor frenzy, gnb, history, geography, ptv (and other music with his genre), insects/bugs, crazy stairs big fan}}$
 </p>
 
 <p align=center>
