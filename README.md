@@ -30,9 +30,9 @@ $\small \color{#ed1b1a}{\text{int whenever you want except if i have dni/dniuid/
 $\large \color{#435a0a}{\text{nominations}}$
 </p>
 
-$\small \color{#6fa535}{\text{portugal: <u>[royaltown - my nomination account](https://github.com/royal-town)</u>; <u>[everypony](https://github.com/pt-everypony)</u>; <u>[Ponytown's Fandoms](https://github.com/pt-fandom)</u>}}$
+$\small \color{#6fa535}{\text{portugal:}}$ <u>[royaltown - my nomination account](https://github.com/royal-town)</u>; <u>[everypony](https://github.com/pt-everypony)</u>; <u>[Ponytown's Fandoms](https://github.com/pt-fandom)</u>
 
-$\small \color{#abf65e}{\text{biggest PortUK shipper: <u>[royaltown - my nomination account](https://github.com/royal-town)</u>}}$
+$\small \color{#abf65e}{\text{biggest PortUK shipper:}}$ <u>[royaltown - my nomination account](https://github.com/royal-town)</u>
 </details>
 </p>
 
