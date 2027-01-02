@@ -33,6 +33,8 @@ $\large \color{#435a0a}{\text{nominations}}$
 $\small \color{#6fa535}{\text{portugal:}}$ <u>[royaltown - my nomination account](https://github.com/royal-town)</u>; <u>[everypony](https://github.com/pt-everypony)</u>; <u>[Ponytown's Fandoms](https://github.com/pt-fandom)</u>
 
 $\small \color{#abf65e}{\text{biggest PortUK shipper:}}$ <u>[royaltown - my nomination account](https://github.com/royal-town)</u>
+
+$\small \color{bbf968}{\text{Berdly:}}$ <u>[SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)</u>
 </details>
 </p>
 
