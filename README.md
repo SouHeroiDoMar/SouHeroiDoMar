@@ -34,7 +34,7 @@ $\small \color{#6fa535}{\text{portugal:}}$ <u>[royaltown - my nomination account
 
 $\small \color{#abf65e}{\text{biggest PortUK shipper:}}$ <u>[royaltown - my nomination account](https://github.com/royal-town)</u>
 
-$\small \color{bbf968}{\text{Berdly:}}$ <u>[SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)</u>
+$\small \color{#bbf968}{\text{Berdly:}}$ <u>[SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)</u>
 </details>
 </p>
 
